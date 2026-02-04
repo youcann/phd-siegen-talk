@@ -1,0 +1,98 @@
+\documentclass[en,navbaroff]{sdqbeamer}
+%compiles with lualatex
+\titleimage{boosterBanner}
+%\groupname{}
+\grouplogo{KARA}
+\title{ErUM FASTER: Activities at KIT IBPT}
+\subtitle{Meeting in Siegen February 2026} 
+\author[Marvin Noll]{\textbf{M. Noll}, E. Bründermann, J.-L. Steinmann}
+\date[09.02.26]{09.02.2026}
+
+%Literatur 
+\usepackage[citestyle=authoryear,bibstyle=numeric,hyperref,backend=biber]{biblatex}
+\addbibresource{lit.bib}
+\bibhang1em
+
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage{mathtools}
+\usepackage{booktabs}
+\usepackage{siunitx}
+\sisetup{detect-all = true, detect-family = true}
+\usepackage{graphicx}
+\sisetup{range-phrase=...}
+\usepackage{tikz}
+\usetikzlibrary{external}
+\tikzexternalize[optimize=false,prefix=tikz/]
+\usepackage{tikzscale}
+\usepackage{pgfgantt}
+\usepackage{soul}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+\usepackage{tikzscale}
+\usepackage[european]{circuitikz}
+\usepackage{animate}
+\usepgfplotslibrary{fillbetween}
+\usepgfplotslibrary{groupplots}
+\usepackage{subcaption}
+
+
+
+\begin{document}
+\KITtitleframe
+%\begin{frame}[t]{Agenda}
+%\tableofcontents[hideallsubsections]
+%\end{frame}
+
+
+\section{KARA}
+\begin{frame}[t]{KARA - The KIT Research Accelerator}
+	 \begin{textblock*}{\textwidth}(3mm,15mm)
+		\centering
+		\includegraphics[height=0.8\textheight]{img/KARAplusbooster2.png}
+	\end{textblock*}
+	\begin{textblock*}{0.5\textwidth}(53.5mm,28.5mm)
+		\centering
+		\begin{itemize}
+			\item Accelerator test facility and \\ synchrotron light source at KIT
+			\item Circumference: \qty{110.4}{\meter}
+			\item Energy range: \qty{500}{\mega\electronvolt} - \qty{2.5}{\giga\electronvolt}
+			\item Beam current up to \qty{200}{\milli\ampere}
+		\end{itemize}
+	\end{textblock*}
+\end{frame}
+
+\begin{frame}[t]{Real-Time Reinforcement Learning at KARA (courtesy Luca Scomparin)}
+	\includegraphics[height=0.7\textheight]{img/luca_1.png}
+\end{frame}
+
+\begin{frame}[t]{Real-Time Reinforcement Learning at KARA (courtesy Luca Scomparin)}
+	\includegraphics[height=0.7\textheight]{img/luca_2.png}
+\end{frame}
+
+\begin{frame}[t]{KARA - The KIT Research Accelerator}
+	\begin{textblock*}{\textwidth}(3mm,15mm)
+		\centering
+		\includegraphics[height=0.8\textheight]{img/KARAplusbooster2.png}
+	\end{textblock*}
+	\begin{textblock*}{0.5\textwidth}(53.5mm,28.5mm)
+		\centering
+		\begin{itemize}
+			\item Accelerator test facility and \\ synchrotron light source at KIT
+			\item Circumference: \qty{110.4}{\meter}
+			\item Energy range: \qty{500}{\mega\electronvolt} - \qty{2.5}{\giga\electronvolt}
+			\item Beam current up to \qty{200}{\milli\ampere}
+		\end{itemize}
+	\end{textblock*}
+\end{frame}
+
+\begin{frame}[t]{FLUTE}
+	
+\end{frame}
+
+\begin{frame}[t]{Reinforcement Learning at FLUTE (courtesy Chenran Xu)}
+	\includegraphics[height=0.7\textheight]{img/chenran_1.png}
+\end{frame}
+
+
+\end{document}
