@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.5.15)  5 FEB 2026 11:07
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.5.15)  5 FEB 2026 13:57
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1956,71 +1956,111 @@ LaTeX Font Info:    Font shape `T1/phv/m/n' will be
 <img/luca_1.png, id=44, 1337.74782pt x 1128.46594pt>
 File: img/luca_1.png Graphic file (type png)
 <use img/luca_1.png>
-Package pdftex.def Info: img/luca_1.png  used on input line 67.
+Package pdftex.def Info: img/luca_1.png  used on input line 78.
 (pdftex.def)             Requested size: 206.1036pt x 173.86252pt.
+<img/luca_3.png, id=45, 697.10437pt x 545.78906pt>
+File: img/luca_3.png Graphic file (type png)
+<use img/luca_3.png>
+Package pdftex.def Info: img/luca_3.png  used on input line 78.
+(pdftex.def)             Requested size: 126.88808pt x 99.34892pt.
 File: logos/kitlogo_en_rgb.pdf Graphic file (type pdf)
 <use logos/kitlogo_en_rgb.pdf>
-Package pdftex.def Info: logos/kitlogo_en_rgb.pdf  used on input line 67.
+Package pdftex.def Info: logos/kitlogo_en_rgb.pdf  used on input line 78.
 (pdftex.def)             Requested size: 56.9055pt x 26.29341pt.
 
 
 [3
 
- <./img/luca_1.png>]
-<img/luca_2.png, id=52, 1309.14093pt x 877.02657pt>
+ <./img/luca_1.png> <./img/luca_3.png>]
+<img/luca_2.png, id=54, 1309.14093pt x 877.02657pt>
 File: img/luca_2.png Graphic file (type png)
 <use img/luca_2.png>
-Package pdftex.def Info: img/luca_2.png  used on input line 71.
-(pdftex.def)             Requested size: 259.52632pt x 173.86252pt.
+Package pdftex.def Info: img/luca_2.png  used on input line 89.
+(pdftex.def)             Requested size: 240.98872pt x 161.44295pt.
+
+Overfull \hbox (27.79971pt too wide) in paragraph at lines 89--89
+[][]  
+ []
+
 File: logos/kitlogo_en_rgb.pdf Graphic file (type pdf)
 <use logos/kitlogo_en_rgb.pdf>
-Package pdftex.def Info: logos/kitlogo_en_rgb.pdf  used on input line 71.
+Package pdftex.def Info: logos/kitlogo_en_rgb.pdf  used on input line 89.
 (pdftex.def)             Requested size: 56.9055pt x 26.29341pt.
 
 
 [4
 
  <./img/luca_2.png>]
-<img/flute.png, id=60, 1306.8825pt x 289.08pt>
-File: img/flute.png Graphic file (type png)
-<use img/flute.png>
-Package pdftex.def Info: img/flute.png  used on input line 82.
-(pdftex.def)             Requested size: 336.85005pt x 74.51358pt.
+<img/booster.pdf, id=62, 241.0867pt x 194.67027pt>
+File: img/booster.pdf Graphic file (type pdf)
+<use img/booster.pdf>
+Package pdftex.def Info: img/booster.pdf  used on input line 110.
+(pdftex.def)             Requested size: 215.33163pt x 173.86252pt.
+
+Overfull \hbox (2.14262pt too wide) in paragraph at lines 110--110
+[][]  
+ []
+
+LaTeX Font Info:    Trying to load font information for TS1+phv on input line 1
+10.
+(/opt/texlive/2025/texmf-dist/tex/latex/psnfss/ts1phv.fd
+File: ts1phv.fd 2020/03/25 scalable font definitions for TS1/phv.
+)
+LaTeX Font Info:    Font shape `TS1/phv/m/n' will be
+(Font)              scaled to size 8.27998pt on input line 110.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `phv' (encoding: TS1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
 File: logos/kitlogo_en_rgb.pdf Graphic file (type pdf)
 <use logos/kitlogo_en_rgb.pdf>
-Package pdftex.def Info: logos/kitlogo_en_rgb.pdf  used on input line 82.
+Package pdftex.def Info: logos/kitlogo_en_rgb.pdf  used on input line 110.
 (pdftex.def)             Requested size: 56.9055pt x 26.29341pt.
 
 
 [5
 
- <./img/flute.png>]
-<img/chenran_1.png, id=68, 822.82407pt x 514.17094pt>
-File: img/chenran_1.png Graphic file (type png)
-<use img/chenran_1.png>
-Package pdftex.def Info: img/chenran_1.png  used on input line 86.
-(pdftex.def)             Requested size: 278.23729pt x 173.86252pt.
+ <./img/booster.pdf>]
+<img/flute.png, id=87, 1306.8825pt x 289.08pt>
+File: img/flute.png Graphic file (type png)
+<use img/flute.png>
+Package pdftex.def Info: img/flute.png  used on input line 123.
+(pdftex.def)             Requested size: 359.324pt x 79.48216pt.
 File: logos/kitlogo_en_rgb.pdf Graphic file (type pdf)
 <use logos/kitlogo_en_rgb.pdf>
-Package pdftex.def Info: logos/kitlogo_en_rgb.pdf  used on input line 86.
+Package pdftex.def Info: logos/kitlogo_en_rgb.pdf  used on input line 123.
 (pdftex.def)             Requested size: 56.9055pt x 26.29341pt.
 
 
 [6
 
- <./img/chenran_1.png>]
-<img/cSTART.png, id=76, 1094.58937pt x 787.44188pt>
-File: img/cSTART.png Graphic file (type png)
-<use img/cSTART.png>
-Package pdftex.def Info: img/cSTART.png  used on input line 97.
-(pdftex.def)             Requested size: 103.56952pt x 74.51358pt.
+ <./img/flute.png>]
+<img/chenran_1.png, id=95, 822.82407pt x 514.17094pt>
+File: img/chenran_1.png Graphic file (type png)
+<use img/chenran_1.png>
+Package pdftex.def Info: img/chenran_1.png  used on input line 127.
+(pdftex.def)             Requested size: 278.23729pt x 173.86252pt.
 File: logos/kitlogo_en_rgb.pdf Graphic file (type pdf)
 <use logos/kitlogo_en_rgb.pdf>
-Package pdftex.def Info: logos/kitlogo_en_rgb.pdf  used on input line 97.
+Package pdftex.def Info: logos/kitlogo_en_rgb.pdf  used on input line 127.
 (pdftex.def)             Requested size: 56.9055pt x 26.29341pt.
 
 
 [7
+
+ <./img/chenran_1.png>]
+<img/cSTART.png, id=104, 1094.58937pt x 787.44188pt>
+File: img/cSTART.png Graphic file (type png)
+<use img/cSTART.png>
+Package pdftex.def Info: img/cSTART.png  used on input line 144.
+(pdftex.def)             Requested size: 207.15573pt x 149.02718pt.
+File: logos/kitlogo_en_rgb.pdf Graphic file (type pdf)
+<use logos/kitlogo_en_rgb.pdf>
+Package pdftex.def Info: logos/kitlogo_en_rgb.pdf  used on input line 144.
+(pdftex.def)             Requested size: 56.9055pt x 26.29341pt.
+
+
+[8
 
  <./img/cSTART.png>]
 \tf@nav=\write7
@@ -2044,19 +2084,19 @@ Package logreq Info: Writing requests to 'siegen.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 74382 strings out of 469590
- 1865232 string characters out of 5445859
- 3018317 words of memory out of 5000000
- 100181 multiletter control sequences out of 15000+600000
- 660358 words of font info for 103 fonts, out of 8000000 for 9000
+ 74481 strings out of 469590
+ 1867422 string characters out of 5445859
+ 3020317 words of memory out of 5000000
+ 100269 multiletter control sequences out of 15000+600000
+ 660788 words of font info for 107 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  142i,14n,137p,1003b,1108s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </opt/texlive/2025/texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb></opt/texli
 ve/2025/texmf-dist/fonts/type1/urw/helvetic/uhvr8a.pfb>
-Output written on siegen.pdf (7 pages, 11006485 bytes).
+Output written on siegen.pdf (8 pages, 12233127 bytes).
 PDF statistics:
- 103 PDF objects out of 1000 (max. 8388607)
- 66 compressed objects within 1 object stream
- 16 named destinations out of 1000 (max. 500000)
- 41062 words of extra memory for PDF output out of 42996 (max. 10000000)
+ 130 PDF objects out of 1000 (max. 8388607)
+ 80 compressed objects within 1 object stream
+ 18 named destinations out of 1000 (max. 500000)
+ 43120 words of extra memory for PDF output out of 51595 (max. 10000000)
 
