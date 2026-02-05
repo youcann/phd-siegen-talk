@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.5.15)  4 FEB 2026 15:40
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.5.15)  5 FEB 2026 11:07
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1981,42 +1981,48 @@ Package pdftex.def Info: logos/kitlogo_en_rgb.pdf  used on input line 71.
 [4
 
  <./img/luca_2.png>]
-File: img/KARAplusbooster2.png Graphic file (type png)
-<use img/KARAplusbooster2.png>
-Package pdftex.def Info: img/KARAplusbooster2.png  used on input line 87.
-(pdftex.def)             Requested size: 333.5859pt x 198.70164pt.
+<img/flute.png, id=60, 1306.8825pt x 289.08pt>
+File: img/flute.png Graphic file (type png)
+<use img/flute.png>
+Package pdftex.def Info: img/flute.png  used on input line 82.
+(pdftex.def)             Requested size: 336.85005pt x 74.51358pt.
 File: logos/kitlogo_en_rgb.pdf Graphic file (type pdf)
 <use logos/kitlogo_en_rgb.pdf>
-Package pdftex.def Info: logos/kitlogo_en_rgb.pdf  used on input line 87.
+Package pdftex.def Info: logos/kitlogo_en_rgb.pdf  used on input line 82.
 (pdftex.def)             Requested size: 56.9055pt x 26.29341pt.
 
 
 [5
 
-]
+ <./img/flute.png>]
+<img/chenran_1.png, id=68, 822.82407pt x 514.17094pt>
+File: img/chenran_1.png Graphic file (type png)
+<use img/chenran_1.png>
+Package pdftex.def Info: img/chenran_1.png  used on input line 86.
+(pdftex.def)             Requested size: 278.23729pt x 173.86252pt.
 File: logos/kitlogo_en_rgb.pdf Graphic file (type pdf)
 <use logos/kitlogo_en_rgb.pdf>
-Package pdftex.def Info: logos/kitlogo_en_rgb.pdf  used on input line 91.
+Package pdftex.def Info: logos/kitlogo_en_rgb.pdf  used on input line 86.
 (pdftex.def)             Requested size: 56.9055pt x 26.29341pt.
 
 
 [6
 
-]
-<img/chenran_1.png, id=72, 822.82407pt x 514.17094pt>
-File: img/chenran_1.png Graphic file (type png)
-<use img/chenran_1.png>
-Package pdftex.def Info: img/chenran_1.png  used on input line 95.
-(pdftex.def)             Requested size: 278.23729pt x 173.86252pt.
+ <./img/chenran_1.png>]
+<img/cSTART.png, id=76, 1094.58937pt x 787.44188pt>
+File: img/cSTART.png Graphic file (type png)
+<use img/cSTART.png>
+Package pdftex.def Info: img/cSTART.png  used on input line 97.
+(pdftex.def)             Requested size: 103.56952pt x 74.51358pt.
 File: logos/kitlogo_en_rgb.pdf Graphic file (type pdf)
 <use logos/kitlogo_en_rgb.pdf>
-Package pdftex.def Info: logos/kitlogo_en_rgb.pdf  used on input line 95.
+Package pdftex.def Info: logos/kitlogo_en_rgb.pdf  used on input line 97.
 (pdftex.def)             Requested size: 56.9055pt x 26.29341pt.
 
 
 [7
 
- <./img/chenran_1.png>]
+ <./img/cSTART.png>]
 \tf@nav=\write7
 \openout7 = `siegen.nav'.
 
@@ -2026,12 +2032,7 @@ Package pdftex.def Info: logos/kitlogo_en_rgb.pdf  used on input line 95.
 \tf@snm=\write9
 \openout9 = `siegen.snm'.
 
-
-
-LaTeX Warning: Hook 'shipout/lastpage' executed on wrong page (5 not 7).
-               Rerun to correct this.
-
-(./siegen.aux)
+ (./siegen.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-04-29>
@@ -2043,19 +2044,19 @@ Package logreq Info: Writing requests to 'siegen.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 74364 strings out of 469590
- 1864915 string characters out of 5445859
- 3014915 words of memory out of 5000000
- 100163 multiletter control sequences out of 15000+600000
+ 74382 strings out of 469590
+ 1865232 string characters out of 5445859
+ 3018317 words of memory out of 5000000
+ 100181 multiletter control sequences out of 15000+600000
  660358 words of font info for 103 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  142i,14n,137p,1003b,1108s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </opt/texlive/2025/texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb></opt/texli
 ve/2025/texmf-dist/fonts/type1/urw/helvetic/uhvr8a.pfb>
-Output written on siegen.pdf (7 pages, 9599249 bytes).
+Output written on siegen.pdf (7 pages, 11006485 bytes).
 PDF statistics:
- 99 PDF objects out of 1000 (max. 8388607)
+ 103 PDF objects out of 1000 (max. 8388607)
  66 compressed objects within 1 object stream
  16 named destinations out of 1000 (max. 500000)
- 41052 words of extra memory for PDF output out of 42996 (max. 10000000)
+ 41062 words of extra memory for PDF output out of 42996 (max. 10000000)
 
